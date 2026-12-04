@@ -1,17 +1,17 @@
-// A cat's honest review of its human, written to $MAKEFUN_OUTPUT_DIR/entry.txt.
-// Node stdlib only. The line is a single sentence: the cat rates its human
-// like an employee on probation, and the only thing saving the human's job
-// is the food service. The program checks its own output against the gate
-// (1-120 characters, not only whitespace) before it writes anything.
+// One Line Only: Your Cat's Honest Review of You — Entry 2
+// The program writes a single cat-review line to $MAKEFUN_OUTPUT_DIR/entry.txt.
+// The line reviews the human as an employer: the laptop is the cat's heated
+// bed, and the 3am zoomies are unpaid overtime. Nothing else is written.
+
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-const REVIEW =
-  "He locks the door, I yowl, he opens it, I leave \u2014 honestly, the food service is the only thing keeping him employed.";
+const LINE =
+  "My human bought a laptop for work; I claimed it as my heated bed, and my 3am zoomies are overtime he never pays.";
 
-const length = [...REVIEW].length;
-if (length < 1 || length > 120 || REVIEW.trim().length === 0) {
-  throw new Error(`review is ${length} characters, outside the 1-120 gate`);
+// Gate: the entry must be 1-120 characters of non-whitespace text.
+if (LINE.length < 1 || LINE.length > 120 || LINE.trim().length === 0) {
+  throw new Error(`Review line is ${LINE.length} characters; must be 1-120`);
 }
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
@@ -22,9 +22,12 @@ if (!outDir) {
 mkdirSync(outDir, { recursive: true });
 
 const outPath = join(outDir, "entry.txt");
-writeFileSync(outPath, REVIEW, "utf8");
+writeFileSync(outPath, LINE, "utf8");
+
+// The grader collects the file as another user: make it world-readable.
+// The VM umask (0007) would otherwise leave it 660.
 try {
   chmodSync(outPath, 0o644);
 } catch {
-  // Permissions are best-effort; the file content is what matters.
+  // Best effort; a chmod failure must not fail the run.
 }

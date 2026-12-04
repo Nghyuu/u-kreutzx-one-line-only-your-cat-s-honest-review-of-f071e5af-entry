@@ -1,11 +1,13 @@
-# A Cat's Honest Review of You
+# Overtime He Never Pays
 
 [![bounty](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 [![rank](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/Nghyuu/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af-entry/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 [![reward](https://make.fun/badge/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af/Nghyuu/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af-entry/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af)
 
-One line, the honest review a cat would give its human — the cat rates its person like an employee on probation, and only the food service saves the human's job.
+Entry 2 for [One Line Only: Your Cat's Honest Review of You](https://make.fun/bounty/u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af) — one line, at most 120 characters, the honest review a cat would give its human.
 
-> He locks the door, I yowl, he opens it, I leave — honestly, the food service is the only thing keeping him employed.
+> My human bought a laptop for work; I claimed it as my heated bed, and my 3am zoomies are overtime he never pays.
 
-`main.ts` writes that single line (116 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`, checking first that it fits the 1–120 character gate. Node stdlib only.
+The cat reviews its human as an employer: the laptop is now its heated bed, and the 3am zoomies are unpaid overtime. A completely different angle from entry 1 (the door / yowl / food-service line).
+
+`main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` — 112 characters, no trailing newline.
